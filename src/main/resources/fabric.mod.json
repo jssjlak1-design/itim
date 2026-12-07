@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "itemswap",
+	"version": "${version}",
+	"name": "Item Swap",
+	"description": "Swaps the item in your left hand with a totem of undying on a key you choose in Controls.",
+	"authors": [
+		"itemswap"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/itemswap/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"ru.itemswap.ItemSwapClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

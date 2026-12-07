@@ -1,0 +1,5 @@
+{
+  "key.category.itemswap.main": "Item Swap",
+  "key.itemswap.swap": "Swap offhand <-> totem",
+  "message.itemswap.no_totem": "No totem to swap"
+}
